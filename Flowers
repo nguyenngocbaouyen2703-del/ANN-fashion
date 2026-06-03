@@ -30,7 +30,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 1,
+      "execution_count": null,
       "metadata": {
         "id": "o09O0sw6EY3G"
       },
@@ -72,7 +72,7 @@
         "# Assuming dataset_path, file_name, and output_dir are defined from kernel state\n",
         "download_and_extract_dataset(dataset_path, file_name, output_dir)"
       ],
-      "execution_count": 23,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -123,7 +123,7 @@
         "class_names = train_ds.class_names\n",
         "print(f\"Class names: {class_names}\")"
       ],
-      "execution_count": 24,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -161,7 +161,7 @@
         "            break\n",
         "        print(line.strip())"
       ],
-      "execution_count": 44,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -255,7 +255,7 @@
         "print(f\"Created training dataset with {tf.data.experimental.cardinality(train_ds).numpy() * batch_size} samples.\")\n",
         "print(f\"Created validation dataset with {tf.data.experimental.cardinality(val_ds).numpy() * batch_size} samples.\")\n"
       ],
-      "execution_count": 49,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -398,7 +398,7 @@
         "print(f\"Created training dataset with {tf.data.experimental.cardinality(train_ds).numpy() * batch_size} samples.\")\n",
         "print(f\"Created validation dataset with {tf.data.experimental.cardinality(val_ds).numpy() * batch_size} samples.\")\n"
       ],
-      "execution_count": 48,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -447,7 +447,7 @@
       "metadata": {
         "id": "-isgo5f1GCvf"
       },
-      "execution_count": 16,
+      "execution_count": null,
       "outputs": []
     },
     {
@@ -464,7 +464,7 @@
         "id": "CPL2mzRMGEFN",
         "outputId": "1d825645-d5e6-4f08-bc1e-28901168efde"
       },
-      "execution_count": 17,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "execute_result",
@@ -497,7 +497,7 @@
         "id": "xeKPcHTRGGQf",
         "outputId": "cccc9681-57d7-46d0-8fbc-313d68b57714"
       },
-      "execution_count": 18,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -535,7 +535,7 @@
         "id": "JtqPKPfcGPqe",
         "outputId": "0c7709e3-b780-4183-9b9d-b42bc94cf20f"
       },
-      "execution_count": 19,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -580,7 +580,7 @@
         "y_true = np.array(y_true)\n",
         "y_pred = np.array(y_pred)\n"
       ],
-      "execution_count": 37,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -627,7 +627,7 @@
         "plt.tight_layout()\n",
         "plt.show()"
       ],
-      "execution_count": 38,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -656,7 +656,7 @@
       "metadata": {
         "id": "G--nFcF5G70I"
       },
-      "execution_count": 33,
+      "execution_count": null,
       "outputs": []
     },
     {
@@ -725,7 +725,7 @@
         "id": "8yHGEemXLVBJ",
         "outputId": "c0d83397-4761-43f7-c9e4-563e98b38a23"
       },
-      "execution_count": 42,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -809,7 +809,7 @@
         "id": "EwmMfb6fOSWz",
         "outputId": "a15418ec-694c-4c3e-8245-7a23a19d8036"
       },
-      "execution_count": 56,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
